@@ -1,6 +1,8 @@
-This extension has been submitted to the Chrome Web Store for review.
+The simplest method is to install from the Chrome Web Store.
 
-In the meantime, you can install this locally by following the [instructions in the Getting Started guide](https://developer.chrome.com/docs/extensions/mv3/getstarted/) or watch [this YouTube video](https://www.youtube.com/watch?v=dhaGRJvJAII) that explains it quite nicely.
+[https://chrome.google.com/webstore/detail/freckle/ldphmaibkhdmcadfnjbgdpfjagekgpom](https://chrome.google.com/webstore/detail/freckle/ldphmaibkhdmcadfnjbgdpfjagekgpom)
+
+If you'd like to mess around a bit, you can install this locally by following the [instructions in the Getting Started guide](https://developer.chrome.com/docs/extensions/mv3/getstarted/) or watch [this YouTube video](https://www.youtube.com/watch?v=dhaGRJvJAII) that explains it quite nicely.
 
 Here's a summary of the steps.
 
